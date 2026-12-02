@@ -24,23 +24,32 @@ The Application shows ads through Unity LevelPlay. LevelPlay and its ad network 
 
 On iOS, the Application asks for your permission before it gets access to the IDFA. If you refuse, ads still show, but they are not personalized. You can also reset your advertising ID or limit ad tracking in your device settings.
 
+**Consent Form (Google User Messaging Platform)**
+
+In the European Economic Area (EEA), the United Kingdom, and other regions where the law requires it, the Application shows a consent form before any ad loads. The form comes from Google's User Messaging Platform (UMP). You can consent, refuse, or choose the purposes and ad partners one by one with "Manage options". The Application passes your choice to LevelPlay and its ad network partners. If you refuse, ads can still show, but they are not personalized.
+
+To show the form, UMP sends information about your device, such as its IP address, to Google, so that Google can find your region. The Application includes the Google Mobile Ads SDK only for this consent form. The Application does not show ads from Google AdMob.
+
+You can change your choice at any time. Open the Shop and tap the "Privacy Options" button. The button shows only in the regions where the consent form applies.
+
 **In-App Purchases**
 
 The Application offers optional in-app purchases. Google Play and the Apple App Store process all payments. The Service Provider does not get or store your payment details.
 
 **Data on Your Device**
 
-Your game progress (coins, upgrades, purchases, and the daily ad count) stays only on your device. The Service Provider has no servers and keeps no copy. If you delete the Application, this data is deleted too.
+Your game progress (coins, upgrades, purchases, and the daily ad count) stays only on your device. Your consent choice from the consent form is also stored on your device. The Service Provider has no servers and keeps no copy. If you delete the Application, this data is deleted too.
 
 **Cookies and Tracking Technologies**
 
-The third-party SDKs in the Application can use device identifiers and similar technologies to show and measure ads. Where required by applicable law, the Application asks for your consent before personalized ads or other non-essential tracking.
+The third-party SDKs in the Application can use device identifiers and similar technologies to show and measure ads. Where required by applicable law, the Application asks for your consent with the consent form (see "Consent Form" above) before personalized ads or other non-essential tracking.
 
 **Third-Party Services**
 
 The Application uses third-party services that have their own privacy policies about how they handle data. Below are the links to the privacy policies of the third-party service providers that the Application uses:
 
 *   [Unity (including Unity LevelPlay)](https://unity.com/legal/privacy-policy)
+*   [Google (User Messaging Platform and Google Mobile Ads SDK)](https://policies.google.com/privacy)
 
 The Service Provider may disclose information:
 
@@ -67,7 +76,7 @@ If you are a California resident, you have the right to know what personal infor
 
 **Opt-Out Rights**
 
-You can limit ad tracking or reset your advertising ID in your device settings. On iOS, you can refuse or turn off tracking permission for the Application in Settings. You can stop all further collection of information by uninstalling the Application. Uninstalling does not automatically delete information that third-party services already collected; contact those services through their privacy policies.
+You can limit ad tracking or reset your advertising ID in your device settings. In the regions where the consent form applies, you can change your consent choice with the "Privacy Options" button in the Shop. On iOS, you can refuse or turn off tracking permission for the Application in Settings. You can stop all further collection of information by uninstalling the Application. Uninstalling does not automatically delete information that third-party services already collected; contact those services through their privacy policies.
 
 **Data Retention**
 
@@ -87,7 +96,7 @@ The Application stores your game progress only on your device and sends no perso
 
 The Service Provider may update this Privacy Policy from time to time. The Service Provider will post the updated Privacy Policy on this page with a new effective date.
 
-This privacy policy is effective as of 2026-11-08.
+This privacy policy is effective as of 2026-12-02.
 
 **Your Consent**
 
