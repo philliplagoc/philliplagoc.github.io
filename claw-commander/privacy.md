@@ -13,16 +13,20 @@ The Service Provider does not collect personal information from you. The Applica
 
 The third-party services in the Application (see "Advertising" below) can automatically collect information when you use the Application. This information can include:
 
-*   Your device's Internet Protocol (IP) address
-*   Your device's advertising ID
-*   Your device model and mobile operating system
-*   How you use the Application and interact with ads, and the time and date of that use
+* Your device's Internet Protocol (IP) address
+* Your device's advertising ID
+* Your device model and mobile operating system
+* How you use the Application and interact with ads, and the time and date of that use
 
 **Advertising**
 
 The Application shows ads through Unity LevelPlay. LevelPlay and its ad network partners can collect your device's advertising ID (Google Advertising ID or Apple IDFA), IP address, device model, operating system, and how you interact with ads. They use this data to show ads, limit how often an ad shows, measure ads, and prevent fraud. With your consent, they can also show personalized ads.
 
-On iOS, the Application asks for your permission before it gets access to the IDFA. If you refuse, ads still show, but they are not personalized. You can also reset your advertising ID or limit ad tracking in your device settings.
+On iOS, the Application asks for your permission with the App Tracking Transparency (ATT) prompt before it gets access to the IDFA. Where the consent form applies (see "Consent Form" below), the ATT prompt shows after the consent form. If you refuse, LevelPlay and its partners do not get the IDFA. Ads still show, but they are not personalized.
+
+Without your ATT permission, LevelPlay and its partners can still use the identifier for vendor (IDFV). The IDFV is the same for all apps from one developer on your device, and it does not link you to other developers' apps. They can also use Apple's SKAdNetwork, which measures ads with no identifier for you or your device.
+
+On Android, you can reset or delete your advertising ID in your device settings.
 
 **Consent Form (Google User Messaging Platform)**
 
@@ -36,6 +40,8 @@ You can change your choice at any time. Open the Shop and tap the "Privacy Optio
 
 The Application offers optional in-app purchases. Google Play and the Apple App Store process all payments. The Service Provider does not get or store your payment details.
 
+On iOS, the "Restore Purchases" button in the Shop asks the App Store for your past purchases of one-time items. The Application gets only the purchase records, such as the product ID. It does not get your Apple Account or your payment details.
+
 **Data on Your Device**
 
 Your game progress (coins, upgrades, purchases, and the daily ad count) stays only on your device. Your consent choice from the consent form is also stored on your device. The Service Provider has no servers and keeps no copy. If you delete the Application, this data is deleted too.
@@ -48,21 +54,22 @@ The third-party SDKs in the Application can use device identifiers and similar t
 
 The Application uses third-party services that have their own privacy policies about how they handle data. Below are the links to the privacy policies of the third-party service providers that the Application uses:
 
-*   [Unity (including Unity LevelPlay)](https://unity.com/legal/privacy-policy)
-*   [Google (User Messaging Platform and Google Mobile Ads SDK)](https://policies.google.com/privacy)
+* [Unity (including Unity LevelPlay)](https://unity.com/legal/privacy-policy)
+* [Google (User Messaging Platform and Google Mobile Ads SDK)](https://policies.google.com/privacy)
+* [Apple (App Store purchases and App Tracking Transparency)](https://www.apple.com/legal/privacy/)
 
 The Service Provider may disclose information:
 
-*   as required by law, such as to comply with a subpoena, or similar legal process;
-*   when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request.
+* as required by law, such as to comply with a subpoena, or similar legal process;
+* when they believe in good faith that disclosure is necessary to protect their rights, protect your safety or the safety of others, investigate fraud, or respond to a government request.
 
 **International Data Transfers**
 
 The third-party service providers may transfer personal data to countries outside your country of residence, including outside the European Economic Area (EEA). Where applicable law requires safeguards for international transfers, these providers use appropriate mechanisms, such as:
 
-*   Standard Contractual Clauses (SCCs) approved by the European Commission
-*   Adequacy decisions or other legally recognized transfer mechanisms
-*   Your consent, where required and legally permitted
+* Standard Contractual Clauses (SCCs) approved by the European Commission
+* Adequacy decisions or other legally recognized transfer mechanisms
+* Your consent, where required and legally permitted
 
 Data protection laws in other countries may differ from those in your jurisdiction.
 
@@ -76,7 +83,7 @@ If you are a California resident, you have the right to know what personal infor
 
 **Opt-Out Rights**
 
-You can limit ad tracking or reset your advertising ID in your device settings. In the regions where the consent form applies, you can change your consent choice with the "Privacy Options" button in the Shop. On iOS, you can refuse or turn off tracking permission for the Application in Settings. You can stop all further collection of information by uninstalling the Application. Uninstalling does not automatically delete information that third-party services already collected; contact those services through their privacy policies.
+On Android, you can reset or delete your advertising ID in your device settings. On iOS, you can refuse the ATT prompt. You can also turn off tracking for the Application, or for all apps, in Settings > Privacy & Security > Tracking. In the regions where the consent form applies, you can change your consent choice with the "Privacy Options" button in the Shop. You can stop all further collection of information by uninstalling the Application. Uninstalling does not automatically delete information that third-party services already collected; contact those services through their privacy policies.
 
 **Data Retention**
 
@@ -96,7 +103,7 @@ The Application stores your game progress only on your device and sends no perso
 
 The Service Provider may update this Privacy Policy from time to time. The Service Provider will post the updated Privacy Policy on this page with a new effective date.
 
-This privacy policy is effective as of 2026-12-02.
+This privacy policy is effective as of 2026-12-16.
 
 **Your Consent**
 
